@@ -290,7 +290,7 @@ export default function LandingView({ onStartFresh, onImportConfig, setActiveTab
 
         {/* Bottom copyright row */}
         <div className="flex flex-col sm:flex-row items-center justify-between pt-6 text-[10px] text-zinc-600 gap-4">
-          <span>Released under the MIT License · Copyright © 2026 OpenCrewStudio. All rights reserved.</span>
+          <span>Released under the Apache 2.0 License · Copyright © 2026 OpenCrewStudio. All rights reserved.</span>
           <span className="font-mono text-zinc-650">Built for developers who value performance and accessibility.</span>
         </div>
       </footer>
