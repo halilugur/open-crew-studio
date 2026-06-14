@@ -151,4 +151,4 @@ Configure settings in the **Provider Settings** panel to connect to your models:
 
 ## 🛡️ License
 
-This project is open-source and available under the MIT License.
+This project is open-source and available under the [Apache 2.0 License](LICENSE).
